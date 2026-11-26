@@ -1,0 +1,18 @@
+title: SIGBIT 2022
+description: 2022 SIGBIT Workshop on Web3 Technologies and Applications, December 10, 2022, Copenhagen, Denmark
+baseurl: /sigbit-2022
+markdown: kramdown
+exclude:
+  - README.md
+
+menu:
+  - title: Home
+    url: /
+  - title: CFP
+    url: /cfp.html
+  - title: Committee
+    url: /committee.html
+  - title: Registration
+    url: /registration.html
+  - title: Program
+    url: /program.html
