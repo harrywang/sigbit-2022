@@ -5,7 +5,7 @@ title: Registration
 
 # Registration
 
-Registration for the SIGBIT workshop was through the [ICIS 2022 Registration System](https://icis2022.aisconferences.org/register/).
+Registration for the SIGBIT workshop was through the [ICIS 2022 Registration System](https://web.archive.org/web/20221210081849/https://icis2022.aisconferences.org/register/).
 
 Regular rates (on or before November 28, 2022):
 

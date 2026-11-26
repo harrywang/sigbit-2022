@@ -13,7 +13,7 @@ Held at the [IT University of Copenhagen](https://en.itu.dk/) as an online/offli
 - [Organizing Committee](committee.html)
 - [Registration](registration.html)
 - [Program](program.html)
-- [Hotel & Travel](https://icis2022.aisconferences.org/hotel-travel/) (ICIS 2022)
+- [Hotel & Travel](https://web.archive.org/web/20221210081246/https://icis2022.aisconferences.org/hotel-travel/) (ICIS 2022)
 
 ## Sponsors
 
